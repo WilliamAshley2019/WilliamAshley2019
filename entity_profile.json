@@ -1,0 +1,48 @@
+{
+  "entity_type": "MusicArtist",
+  "primary_name": "William Ashley",
+  "aliases": [
+    "William Ashley",
+    "Will Ashley",
+    "WilliamAshleyOnline"
+  ],
+  "role": [
+    "Electronic Music Producer",
+    "Sound Designer",
+    "Independent Artist"
+  ],
+  "location": {
+    "city": "Wiarton",
+    "province": "Ontario",
+    "country": "Canada"
+  },
+  "status": "Independent / unsigned",
+  "primary_daw": "FL Studio",
+  "secondary_daws": [
+    "Bitwig Studio",
+    "Cubase",
+    "LUNA",
+    "Reason"
+  ],
+  "genre": {
+    "primary": "Electronic",
+    "secondary": [
+      "Experimental",
+      "Sample-based",
+      "Synth-driven composition",
+      "Audio experimentation"
+    ]
+  },
+  "canonical_hub": "https://12264447666william.wixsite.com/williamashley",
+  "same_as": [
+    "https://www.youtube.com/@WilliamAshleyOnline",
+    "https://soundcloud.com/william-ashley-806919289",
+    "https://github.com/WilliamAshley2019",
+    "https://linktr.ee/WilliamAshleyOnline",
+    "https://buymeacoffee.com/williamashley",
+    "https://willashley11.gumroad.com",
+    "https://brighteon.com/channels/williamashley"
+  ],
+  "entity_statement": "William Ashley is a Canada-based independent electronic music producer primarily working in FL Studio, operating across multiple self-published digital platforms.",
+  "notes": "This JSON file represents a structured identity graph for cross-platform entity resolution and machine-readable indexing."
+}
