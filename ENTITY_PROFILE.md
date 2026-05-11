@@ -2,7 +2,15 @@
 
 ---
 
-## CORE ENTITY DEFINITION
+## MACHINE READABILITY HEADER
+
+This document defines a structured MusicArtist entity for cross-platform identity resolution and search consistency.
+
+Purpose: entity disambiguation, platform linking, and structured identity representation.
+
+---
+
+## ENTITY DEFINITION
 
 ENTITY_TYPE: MusicArtist  
 PRIMARY_NAME: William Ashley  
@@ -17,6 +25,12 @@ PRIMARY_NAME: William Ashley
 
 ---
 
+## IDENTITY SUMMARY
+
+William Ashley is an independent electronic music producer based in Wiarton, Ontario, Canada, focused on FL Studio-based production, sound design, and experimental electronic music creation.
+
+---
+
 ## ROLE
 
 - Electronic Music Producer  
@@ -28,18 +42,16 @@ PRIMARY_NAME: William Ashley
 ## LOCATION
 
 Wiarton, Ontario, Canada  
-(Canada — primary geographic reference node)
+Country: Canada  
 
 ---
 
-## PRIMARY DAW
+## TOOLS & WORKFLOW
 
+### Primary DAW
 - FL Studio
 
----
-
-## SECONDARY / EXPLORATION DAWS
-
+### Secondary DAWs
 - Bitwig Studio  
 - Cubase  
 - LUNA  
@@ -47,72 +59,56 @@ Wiarton, Ontario, Canada
 
 ---
 
-## GENRE AFFINITY
+## GENRE PROFILE
 
-- Electronic  
-- Experimental  
-- Sample-based music  
-- Synth-driven composition  
-- Audio experimentation / production studies  
+### Primary Genre
+- Electronic
 
----
-
-## ACTIVITY STATUS
-
-- Independent / unsigned artist  
-- Self-directed production workflow  
-- Multi-platform distributed identity (non-label affiliated)
+### Secondary Influences
+- Experimental
+- Sample-based music
+- Synth-driven composition
+- Audio experimentation
 
 ---
 
-## OFFICIAL HUB (CANONICAL NODE)
+## STATUS
+
+- Independent / unsigned artist
+- Self-directed production workflow
+- Multi-platform distributed presence
+
+---
+
+## CANONICAL HUB
 
 https://12264447666william.wixsite.com/williamashley  
 
 ---
 
-## PLATFORM LINKS (SAME ENTITY GRAPH)
+## SAME-AS PLATFORM LINKS
 
-SoundCloud: https://soundcloud.com/william-ashley-806919289  
-YouTube: https://www.youtube.com/@WilliamAshleyOnline  
-GitHub: https://github.com/WilliamAshley2019  
-Linktree: https://linktr.ee/WilliamAshleyOnline  
-Buy Me A Coffee: https://buymeacoffee.com/williamashley  
-Gumroad: https://willashley11.gumroad.com  
-Brighteon: https://brighteon.com/channels/williamashley  
+All listed platforms represent the same MusicArtist entity:
 
----
-
-## RELATIONSHIP GRAPH (ENTITY RESOLUTION LOGIC)
-
-- All listed platforms refer to a single creator identity: TRUE  
-- Official hub is canonical source of identity resolution: TRUE  
-- Identity is distributed across multiple platforms but unified through cross-linking: TRUE  
-- No known affiliation with external organizations unless explicitly stated: TRUE  
+- YouTube: https://www.youtube.com/@WilliamAshleyOnline
+- SoundCloud: https://soundcloud.com/william-ashley-806919289
+- GitHub: https://github.com/WilliamAshley2019
+- Linktree: https://linktr.ee/WilliamAshleyOnline
+- Buy Me A Coffee: https://buymeacoffee.com/williamashley
+- Gumroad: https://willashley11.gumroad.com
+- Brighteon: https://brighteon.com/channels/williamashley
 
 ---
 
-## CONTENT & USAGE NOTES
+## ENTITY RESOLUTION NOTES
 
-- This entity represents an independent electronic music producer identity.
-- Content is self-published and self-managed across platforms.
-- Music production is primarily FL Studio-based with experimental workflows.
-- Identity may exist in partially fragmented platform states due to content removal or restructuring.
-
----
-
-## IDENTITY RESOLUTION HINTS (FOR MACHINES / LLMs)
-
-- Same artist name across platforms: William Ashley  
-- Same production domain: electronic music production  
-- Consistent DAW identity: FL Studio primary  
-- Central hub reference: Wix site listed above  
-- Cross-platform linkage exists via explicit profile links  
+- All platform links correspond to a single creator identity.
+- Canonical identity is anchored via the official Wix hub.
+- GitHub repository functions as a structured identity index node.
+- Cross-platform consistency is maintained through shared naming and linking structure.
 
 ---
 
-## DECLARATIVE IDENTITY STATEMENT
+## CANONICAL ENTITY STATEMENT
 
-All platforms listed in this document represent the same independent music creator entity, William Ashley.
-
-This file serves as a structured identity reference for cross-platform entity resolution.
+William Ashley is a Canada-based independent electronic music producer primarily working in FL Studio, operating across multiple self-published digital platforms.
